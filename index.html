@@ -3,66 +3,69 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#d9ff43">
-  <title>SKZ Posters</title>
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Posters K-pop pour les STAY : découvre la collection Stray Kids et choisis ton membre préféré.">
+  <title>STAY WALL — Posters Stray Kids</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="topbar">Livraison gratuite dès 45 € <button class="lang" type="button">FR ⌄</button></div>
+  <div class="announcement">BIENVENUE CHEZ LES STAY <span>✦</span> LIVRAISON OFFERTE DÈS 45 €</div>
   <header class="header">
-    <a class="logo" href="#"><span>SKZ</span><strong>POSTERS</strong></a>
-    <nav><a href="#shop">Boutique</a><a href="#new">Nouvelle collection</a><a href="#about">À propos</a></nav>
-    <button class="cart" type="button" aria-label="Panier">♡ <b id="cartCount">0</b></button>
+    <a class="logo" href="#home" aria-label="Stay Wall, accueil"><span>STAY</span><b>WALL<span class="red-dot">.</span></b></a>
+    <nav aria-label="Navigation principale"><a href="#collection">Collection</a><a href="#members">Par membre</a><a href="#about">À propos</a></nav>
+    <button class="cart-button" id="openCart" type="button" aria-label="Ouvrir le panier">PANIER <span id="cartCount">0</span></button>
   </header>
 
   <main>
-    <section class="hero" id="new">
-      <div class="hero-copy">
-        <p class="eyebrow"><i></i> Nouvelle collection</p>
-        <h1>Affiche<br>ta <em>vibe.</em></h1>
-        <p>Des posters modernes, pensés pour les vrais STAY. Accroche ton univers Stray Kids au mur.</p>
-        <a class="cta" href="#shop">Voir la collection <b>↗</b></a>
+    <section class="hero" id="home">
+      <div class="hero-image" role="img" aria-label="Photo promotionnelle de Stray Kids"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> Pour les STAY, avec amour</p>
+        <h1>YOUR WALL.<br><em>YOUR BIAS.</em></h1>
+        <p>Fais de ta chambre ton propre univers Stray Kids. Trouve le poster qui te ressemble.</p>
+        <a class="button button-red" href="#collection">DÉCOUVRIR LA COLLECTION <b>↘</b></a>
+        <div class="hero-note"><span>01</span> STRAY KIDS · STAY FOREVER</div>
       </div>
-      <div class="hero-art">
-        <div class="photo-frame">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Stray_Kids_230109.jpg" alt="Stray Kids lors d'une photographie promotionnelle">
-          <span>STRAY KIDS • 2026</span>
-        </div>
-        <div class="burst">NEW<br><strong>DROP</strong></div>
-        <div class="sticker">LIMITÉ<br><strong>×200</strong></div>
-      </div>
+      <div class="hero-stamp">STAY<br><strong>LOUD</strong></div>
     </section>
 
-    <section class="advantages">
-      <p><b>✦</b><span><strong>Papiers premium</strong><small>250 g/m²</small></span></p>
-      <p><b>◫</b><span><strong>Formats variés</strong><small>30 × 40 cm</small></span></p>
-      <p><b>♲</b><span><strong>Éco-responsable</strong><small>Emballe recyclable</small></span></p>
-      <p><b>♡</b><span><strong>Service fan</strong><small>Réponse rapide</small></span></p>
-    </section>
+    <section class="ticker" aria-label="Slogan"><div>STRAY KIDS EVERYWHERE ALL AROUND THE WORLD <span>✦</span> STAY FOREVER <span>✦</span> STRAY KIDS EVERYWHERE ALL AROUND THE WORLD <span>✦</span></div></section>
 
-    <section class="shop" id="shop">
-      <div class="section-title">
-        <div><p class="eyebrow"><i></i> À accrocher partout</p><h2>La collection</h2></div>
-        <div class="filters">
-          <button class="active" type="button" data-filter="all">Tous</button>
-          <button type="button" data-filter="group">Groupe</button>
-          <button type="button" data-filter="member">Membres</button>
-        </div>
-      </div>
-
+    <section class="collection section" id="collection">
+      <div class="section-heading"><div><p class="eyebrow"><span></span> Ton prochain coup de cœur</p><h2>À LA UNE<span class="red-dot">.</span></h2></div><a class="text-link" href="#members">CHOISIR PAR MEMBRE <b>↗</b></a></div>
       <div class="products">
-        <article class="product" data-category="group"><div class="product-photo lime"><span class="badge">Best-seller</span><div class="poster-art maniac"><span>ODDINARY</span><strong>MANIAC</strong><small>STRAY KIDS</small></div><button class="add" type="button" data-name="Poster Maniac">+</button></div><div class="product-info"><div><h3>Poster Maniac</h3><p>Série Concepts</p></div><strong>24 €</strong></div></article>
-        <article class="product" data-category="member"><div class="product-photo pink"><div class="poster-art felix"><span>STAY</span><strong>FELIX</strong><small>VOIR • CHOISIR • ÊTRE</small></div><button class="add" type="button" data-name="Portrait Felix">+</button></div><div class="product-info"><div><h3>Portrait Felix</h3><p>Série Membres</p></div><strong>22 €</strong></div></article>
-        <article class="product" data-category="group"><div class="product-photo blue"><span class="badge dark">Nouveau</span><div class="poster-art ate"><span>HOP</span><strong>ATE</strong><small>8 × 8</small></div><button class="add" type="button" data-name="Poster ATE">+</button></div><div class="product-info"><div><h3>Poster ATE</h3><p>Série Albums</p></div><strong>24 €</strong></div></article>
-        <article class="product" data-category="member"><div class="product-photo silver"><div class="poster-art hyunjin"><span>YOU MAKE</span><strong>STRAY<br>KIDS STAY</strong><small>LIGHT</small></div><button class="add" type="button" data-name="Portrait Hyunjin">+</button></div><div class="product-info"><div><h3>Portrait Hyunjin</h3><p>Série Membres</p></div><strong>22 €</strong></div></article>
+        <article class="product"><div class="product-art art-red"><span class="edition">ÉDITION STAY</span><div class="graphic-word">STRAY<br>KIDS</div><span class="graphic-caption">EVERYWHERE ALL AROUND THE WORLD</span><button class="add-button" data-name="Poster Everywhere" data-price="24" type="button" aria-label="Ajouter Poster Everywhere au panier">+</button></div><div class="product-info"><div><h3>EVERYWHERE</h3><p>Poster typographique · 30 × 40 cm</p></div><strong>24 €</strong></div></article>
+        <article class="product"><div class="product-art art-white"><span class="edition">8 MAKES 1 TEAM</span><div class="eight">8<span>♥</span></div><div class="graphic-word dark-word">ONE<br>TEAM</div><span class="graphic-caption dark-caption">YOU MAKE STRAY KIDS STAY</span><button class="add-button" data-name="Poster One Team" data-price="22" type="button" aria-label="Ajouter Poster One Team au panier">+</button></div><div class="product-info"><div><h3>ONE TEAM</h3><p>Poster graphique · 30 × 40 cm</p></div><strong>22 €</strong></div></article>
+        <article class="product"><div class="product-art art-photo"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Stray_Kids_230109.jpg" alt="Photo de groupe promotionnelle de Stray Kids" loading="lazy"><span class="photo-tag">THE 8</span><button class="add-button" data-name="Poster The 8" data-price="26" type="button" aria-label="Ajouter Poster The 8 au panier">+</button></div><div class="product-info"><div><h3>THE 8</h3><p>Poster photo · 30 × 40 cm</p></div><strong>26 €</strong></div></article>
       </div>
-      <p class="credit" id="about">Photo d'en-tête : <a href="https://commons.wikimedia.org/wiki/File:Stray_Kids_230109.jpg" target="_blank" rel="noopener">Stray Kids 230109</a> — Wikimedia Commons, CC BY 3.0.</p>
     </section>
+
+    <section class="members-section section" id="members">
+      <div class="section-heading"><div><p class="eyebrow"><span></span> Huit voix, une famille</p><h2>TON BIAS<span class="red-dot">.</span></h2></div><p class="section-intro">Choisis ton membre préféré pour découvrir sa sélection.</p></div>
+      <div class="member-grid">
+        <button class="member-card m1" data-member="Bang Chan" type="button"><span>01 / LEADER</span><strong>BANG<br>CHAN</strong><i>↗</i></button>
+        <button class="member-card m2" data-member="Lee Know" type="button"><span>02 / DANCER</span><strong>LEE<br>KNOW</strong><i>↗</i></button>
+        <button class="member-card m3" data-member="Changbin" type="button"><span>03 / RAPPER</span><strong>CHANG<br>BIN</strong><i>↗</i></button>
+        <button class="member-card m4" data-member="Hyunjin" type="button"><span>04 / ARTIST</span><strong>HYUN<br>JIN</strong><i>↗</i></button>
+        <button class="member-card m5" data-member="Han" type="button"><span>05 / ALL-ROUNDER</span><strong>HAN</strong><i>↗</i></button>
+        <button class="member-card m6" data-member="Felix" type="button"><span>06 / DEEP VOICE</span><strong>FELIX</strong><i>↗</i></button>
+        <button class="member-card m7" data-member="Seungmin" type="button"><span>07 / VOCAL</span><strong>SEUNG<br>MIN</strong><i>↗</i></button>
+        <button class="member-card m8" data-member="I.N" type="button"><span>08 / MAKNAE</span><strong>I.N</strong><i>↗</i></button>
+      </div>
+      <p class="member-message" id="memberMessage" aria-live="polite">Clique sur un membre pour voir sa sélection.</p>
+    </section>
+
+    <section class="promise" id="about"><span class="promise-star">✳</span><p>FAIT POUR LES STAY.<br><strong>IMAGINÉ POUR TES MURS.</strong></p><span class="promise-tag">STAY<br>TOGETHER</span></section>
   </main>
-  <div class="toast" id="toast" role="status">Ajouté au panier</div>
+
+  <footer class="footer"><a class="logo" href="#home"><span>STAY</span><b>WALL<span class="red-dot">.</span></b></a><p>Une boutique fan indépendante. Non affiliée à JYP Entertainment ou Stray Kids.</p><small>Photo : Wikimedia Commons, <a href="https://commons.wikimedia.org/wiki/File:Stray_Kids_230109.jpg" target="_blank" rel="noopener noreferrer">Stray Kids 230109</a>, licence CC BY 3.0.</small></footer>
+
+  <dialog class="cart-dialog" id="cartDialog"><div class="cart-head"><div><p class="eyebrow"><span></span> Ta sélection</p><h2>TON PANIER</h2></div><button class="close-cart" id="closeCart" aria-label="Fermer le panier" type="button">×</button></div><div id="cartItems" class="cart-items"><p class="empty-cart">Ton panier est encore vide.</p></div><div class="cart-bottom"><div class="cart-total">TOTAL <strong id="cartTotal">0 €</strong></div><button class="button button-red checkout" id="checkout" type="button">ACHETER <b>↗</b></button><small>Démo de boutique : le paiement en ligne n'est pas encore activé.</small></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="script.js"></script>
 </body>
 </html>
