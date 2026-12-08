@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#d9ff43">
+  <title>SKZ Posters</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar">Livraison gratuite dès 45 € <button class="lang" type="button">FR ⌄</button></div>
+  <header class="header">
+    <a class="logo" href="#"><span>SKZ</span><strong>POSTERS</strong></a>
+    <nav><a href="#shop">Boutique</a><a href="#new">Nouvelle collection</a><a href="#about">À propos</a></nav>
+    <button class="cart" type="button" aria-label="Panier">♡ <b id="cartCount">0</b></button>
+  </header>
+
+  <main>
+    <section class="hero" id="new">
+      <div class="hero-copy">
+        <p class="eyebrow"><i></i> Nouvelle collection</p>
+        <h1>Affiche<br>ta <em>vibe.</em></h1>
+        <p>Des posters modernes, pensés pour les vrais STAY. Accroche ton univers Stray Kids au mur.</p>
+        <a class="cta" href="#shop">Voir la collection <b>↗</b></a>
+      </div>
+      <div class="hero-art">
+        <div class="photo-frame">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Stray_Kids_230109.jpg" alt="Stray Kids lors d'une photographie promotionnelle">
+          <span>STRAY KIDS • 2026</span>
+        </div>
+        <div class="burst">NEW<br><strong>DROP</strong></div>
+        <div class="sticker">LIMITÉ<br><strong>×200</strong></div>
+      </div>
+    </section>
+
+    <section class="advantages">
+      <p><b>✦</b><span><strong>Papiers premium</strong><small>250 g/m²</small></span></p>
+      <p><b>◫</b><span><strong>Formats variés</strong><small>30 × 40 cm</small></span></p>
+      <p><b>♲</b><span><strong>Éco-responsable</strong><small>Emballe recyclable</small></span></p>
+      <p><b>♡</b><span><strong>Service fan</strong><small>Réponse rapide</small></span></p>
+    </section>
+
+    <section class="shop" id="shop">
+      <div class="section-title">
+        <div><p class="eyebrow"><i></i> À accrocher partout</p><h2>La collection</h2></div>
+        <div class="filters">
+          <button class="active" type="button" data-filter="all">Tous</button>
+          <button type="button" data-filter="group">Groupe</button>
+          <button type="button" data-filter="member">Membres</button>
+        </div>
+      </div>
+
+      <div class="products">
+        <article class="product" data-category="group"><div class="product-photo lime"><span class="badge">Best-seller</span><div class="poster-art maniac"><span>ODDINARY</span><strong>MANIAC</strong><small>STRAY KIDS</small></div><button class="add" type="button" data-name="Poster Maniac">+</button></div><div class="product-info"><div><h3>Poster Maniac</h3><p>Série Concepts</p></div><strong>24 €</strong></div></article>
+        <article class="product" data-category="member"><div class="product-photo pink"><div class="poster-art felix"><span>STAY</span><strong>FELIX</strong><small>VOIR • CHOISIR • ÊTRE</small></div><button class="add" type="button" data-name="Portrait Felix">+</button></div><div class="product-info"><div><h3>Portrait Felix</h3><p>Série Membres</p></div><strong>22 €</strong></div></article>
+        <article class="product" data-category="group"><div class="product-photo blue"><span class="badge dark">Nouveau</span><div class="poster-art ate"><span>HOP</span><strong>ATE</strong><small>8 × 8</small></div><button class="add" type="button" data-name="Poster ATE">+</button></div><div class="product-info"><div><h3>Poster ATE</h3><p>Série Albums</p></div><strong>24 €</strong></div></article>
+        <article class="product" data-category="member"><div class="product-photo silver"><div class="poster-art hyunjin"><span>YOU MAKE</span><strong>STRAY<br>KIDS STAY</strong><small>LIGHT</small></div><button class="add" type="button" data-name="Portrait Hyunjin">+</button></div><div class="product-info"><div><h3>Portrait Hyunjin</h3><p>Série Membres</p></div><strong>22 €</strong></div></article>
+      </div>
+      <p class="credit" id="about">Photo d'en-tête : <a href="https://commons.wikimedia.org/wiki/File:Stray_Kids_230109.jpg" target="_blank" rel="noopener">Stray Kids 230109</a> — Wikimedia Commons, CC BY 3.0.</p>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status">Ajouté au panier</div>
+  <script src="script.js"></script>
+</body>
+</html>
